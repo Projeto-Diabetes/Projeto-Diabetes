@@ -1,0 +1,109 @@
+
+/* Configurações gerais */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+}
+
+/* Logo */
+.navbar-brand {
+    color: #166534;
+}
+
+/* Links */
+.nav-link {
+    color: #475569;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+/* Efeito ao passar o mouse */
+.nav-link:hover {
+    color: #16a34a;
+}
+
+/* Botão */
+.btn-success {
+    background-color: #16845b;
+    border-color: #16845b;
+}
+
+/* Efeito do botão */
+.btn-success:hover {
+    background-color: #116b49;
+    border-color: #116b49;
+}
+
+
+.banner {
+    background-image:
+        linear-gradient(
+            rgba(10, 40, 25, 0.65),
+            rgba(10, 40, 25, 0.65)
+        ),
+        url("img/banner-diabetes.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    min-height: 550px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 80px 0;
+}
+
+/* CONTEÚDO */
+.banner-conteudo {
+    max-width: 850px;
+}
+
+/* LETREIRO */
+.banner-letreiro {
+    color: #BBF7D0;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* TÍTULO */
+.banner h1 {
+    color: white;
+    font-size: 52px;
+    font-weight: 800;
+    margin-top: 25px;
+    margin-bottom: 20px;
+}
+
+/* DESTAQUE DO TÍTULO */
+.banner h1 span {
+    display: block;
+    color: #86EFAC;
+}
+
+/* DESCRIÇÃO */
+.banner p {
+    color: white;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 768px) {
+
+    .banner {
+        min-height: 480px;
+        padding: 60px 0;
+    }
+
+    .banner h1 {
+        font-size: 34px;
+    }
+
+    .banner p {
+        font-size: 16px;
+    }
+
+}
