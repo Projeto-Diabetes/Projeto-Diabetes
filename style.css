@@ -5,7 +5,7 @@ html {
 /* Configurações gerais */
 body {
     font-family: Arial, sans-serif;
-    background-color: #ffffff;
+    background-color: #f0f7f3;
 }
 
 /* Logo */
@@ -92,9 +92,199 @@ body {
     font-size: 18px;
     margin-bottom: 30px;
 }
+/* Seção Sobre */
+#bg-card-diabetes {
+  background-color: #86efadb1;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0px 6px 10px rgba(0, 0, 0, 0.396);
+}
 
+#bg-card-diabetes #titulo {
+  font-size: 50px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+  padding-bottom: 20px;
+}
+
+#bg-card-diabetes #paragrafo {
+  font-size: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+  font-weight: bold;
+}
+
+#bg-card-diabetes #titulo-back {
+  font-size: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+}
+
+#imagem-principal {
+  border-radius: 10px;
+  box-shadow: 0px 6px 10px rgba(0, 0, 0, 0.396);
+}
+
+/* Define a profundidade 3D e altura mínima para não achatar */
+.flip-card {
+  perspective: 1000px;
+  min-height: 360px;
+}
+
+/* Container que realmente gira */
+.flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.7s cubic-bezier(0.4, 0.2, 0.2, 1);
+  transform-style: preserve-3d;
+}
+
+/* Classe ativada via JS para girar 180 graus */
+.flip-card.virado .flip-card-inner {
+  transform: rotateY(180deg);
+}
+
+/* Frente e Verso sobrepostos */
+.flip-card-front,
+.flip-card-back {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  -webkit-backface-visibility: hidden; /* Suporte Safari */
+  backface-visibility: hidden;
+}
+
+/* O verso já começa rotacionado 180deg */
+.flip-card-back {
+  transform: rotateY(180deg);
+}
+
+/* Opcional: controla a largura máxima total da seção */
+#tipos-diabetes.container-lg {
+  max-width: 960px;
+}
+
+.titulo-principal {
+  font-size: clamp(1.75rem, 3.2vw, 2.5rem);
+  font-family: Arial, Helvetica, sans-serif;
+  color: #0a5c3e;
+  font-weight: bold;
+  padding-top: 40px;
+  padding-bottom: 28px;
+}
+
+.imagem-diabetes {
+  width: 100%;
+  height: 100%;
+  min-height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0px 6px 10px rgba(0, 0, 0, 0.396);
+}
+
+/* Container do efeito 3D Flip */
+.flip-tipo {
+  perspective: 1000px;
+  min-height: 300px;
+}
+
+.flip-tipo-alto {
+  min-height: 440px;
+}
+
+.flip-tipo-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: inherit;
+  transition: transform 0.7s cubic-bezier(0.4, 0.2, 0.2, 1);
+  transform-style: preserve-3d;
+}
+
+.flip-tipo.virado-tipo .flip-tipo-inner {
+  transform: rotateY(180deg);
+}
+
+.flip-tipo-front,
+.flip-tipo-back {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+.flip-tipo-back {
+  transform: rotateY(180deg);
+  padding: 24px;
+}
+
+/* Estilo visual do card */
+.card-diabetes {
+  background-color: #16845b;
+  border-radius: 10px;
+  padding: 24px;
+  box-shadow: 0px 6px 10px rgba(0, 0, 0, 0.396);
+}
+
+.titulo-tipos {
+  font-size: clamp(1.35rem, 2.2vw, 1.85rem);
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+  font-weight: bold;
+}
+
+.paragrafo-tipos {
+  font-size: 16px;
+  line-height: 1.5;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+  text-align: left;
+}
+
+.paragrafo-tipos-verso {
+  font-size: 15px;
+  line-height: 1.4;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+  text-align: left;
+}
+
+#lista {
+  width: 100%;
+  max-width: fit-content; /* Mantém o bloco compacto, encostado à esquerda */
+  padding-left: 1.5rem;
+  margin-left: 0;
+  margin-right: auto;
+}
+
+@media (max-width: 767.98px) {
+  .imagem-diabetes {
+    height: 220px;
+    min-height: 220px;
+  }
+
+  .flip-tipo,
+  .flip-tipo-alto,
+  .flip-tipo-inner {
+    min-height: 340px;
+  }
+
+  .flip-tipo-alto,
+  .flip-tipo-alto .flip-tipo-inner {
+    min-height: 470px;
+  }
+
+  .card-diabetes {
+    padding: 20px;
+  }
+}
+/* QUIZ */
 .quiz-section {
-    background-color: #f0f7f3;
+    background-color: #dbefe3;
     padding: 65px 0;
 }
 
