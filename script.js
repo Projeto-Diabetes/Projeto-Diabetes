@@ -2,7 +2,7 @@
 const carousel = document.getElementById("carousel");
 
 const cards = Array.from(
-    document.querySelectorAll(".card")
+    document.querySelectorAll("#carousel .card")
 );
 
 const prevBtn = document.getElementById("prevBtn");
@@ -41,7 +41,10 @@ function updateCarousel() {
         const distance = Math.abs(position);
 
         // Esconde os cards além de 3 posições
-        if (distance > 3) {
+        const narrow = window.innerWidth < 768;
+        card.tabIndex = distance === 0 ? 0 : -1;
+        card.setAttribute("aria-hidden", String(distance !== 0));
+        if (distance > (narrow ? 0 : 3)) {
             card.style.opacity = "0";
             card.style.pointerEvents = "none";
             card.style.zIndex = "0";
@@ -50,7 +53,7 @@ function updateCarousel() {
             return;
         }
 
-        const spacing = 170;
+        const spacing = Math.min(170, carousel.parentElement.clientWidth / 7);
 
         // Posicionamento horizontal
         const translateX = position * spacing;
@@ -126,7 +129,7 @@ prevBtn.addEventListener("click", () => {
 function startAutoplay() {
 
     // Impede criar vários temporizadores
-    if (autoplay !== undefined) {
+    if (autoplay !== undefined || modal.classList.contains("active") || window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
         return;
     }
 
@@ -240,3 +243,8 @@ updateCarousel();
 startAutoplay();
 
 
+
+window.addEventListener("resize", updateCarousel);
+carousel.addEventListener("keydown", event => { if (event.key === "Enter" || event.key === " ") { if (event.target.matches(".card")) { event.preventDefault(); event.target.click(); } } });
+carousel.addEventListener("focusin", stopAutoplay);
+carousel.addEventListener("focusout", startAutoplay);

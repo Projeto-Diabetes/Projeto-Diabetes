@@ -3,48 +3,75 @@ html {
 }
 
 /* Configurações gerais */
+
 body {
     font-family: Arial, sans-serif;
     background-color: #f0f7f3;
 }
 
+/* Configurações das seções */
+
+.section-content {
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+.section-band {
+    background-color: #ffffff;
+}
+
+.tips-section {
+    background-color: #f0f7f3;
+}
+
 /* Logo */
+
 .navbar-brand {
     color: #166534;
 }
 
-/* Links */
-.nav-link {
-    color: #475569;
-    font-weight: 500;
-    transition: 0.3s;
+/* Links de navegação */
+
+.navbar .navbar-nav {
+    align-items: center;
+    gap: 22px;
 }
 
-/* Efeito ao passar o mouse */
-.nav-link:hover {
-    color: #16a34a;
+.navbar .nav-link {
+    color: #475569;
+    font-weight: 500;
+    padding: 8px 0;
+    border-bottom: 2px solid transparent;
+    white-space: nowrap;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus-visible {
+    color: #167a55;
+    border-bottom-color: #167a55;
 }
 
 /* Botão */
+
 .btn-success {
     background-color: #16845b;
     border-color: #16845b;
 }
 
 /* Efeito do botão */
+
 .btn-success:hover {
     background-color: #116b49;
     border-color: #116b49;
 }
 
-
 .banner {
     background-image:
-        linear-gradient(
-            rgba(10, 40, 25, 0.65),
-            rgba(10, 40, 25, 0.65)
-        ),
-        url("img/banner-diabetes.jpg");
+    linear-gradient(
+        rgba(10, 40, 25, 0.65),
+        rgba(10, 40, 25, 0.65)
+    ),
+    url("imagens/banner-diabetes.jpg");
 
     background-size: cover;
     background-position: center;
@@ -59,19 +86,22 @@ body {
 }
 
 /* CONTEÚDO */
+
 .banner-conteudo {
     max-width: 850px;
 }
 
 /* LETREIRO */
+
 .banner-letreiro {
-    color: #BBF7D0;
+    color: #bbf7d0;
     font-size: 14px;
     font-weight: bold;
     letter-spacing: 2px;
 }
 
 /* TÍTULO */
+
 .banner h1 {
     color: white;
     font-size: 52px;
@@ -81,208 +111,196 @@ body {
 }
 
 /* DESTAQUE DO TÍTULO */
+
 .banner h1 span {
     display: block;
-    color: #86EFAC;
+    color: #86efac;
 }
 
 /* DESCRIÇÃO */
+
 .banner p {
     color: white;
     font-size: 18px;
-    margin-bottom: 30px;
+    margin-bottom: 0;
 }
+
 /* Seção Sobre */
-#bg-card-diabetes {
-  background-color: #86efadb1;
-  border-radius: 10px;
-  padding: 20px;
-  box-shadow: 0px 6px 10px rgba(0, 0, 0, 0.396);
+
+#bg-card-diabetes .flip-card-front,
+#bg-card-diabetes .flip-card-back {
+    border-radius: 10px;
+    box-shadow: 0px 6px 10px rgba(0, 0, 0, 0.396);
 }
 
 #bg-card-diabetes #titulo {
-  font-size: 50px;
-  font-family: Arial, Helvetica, sans-serif;
-  color: white;
-  padding-bottom: 20px;
+    font-size: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    padding-bottom: 20px;
 }
 
 #bg-card-diabetes #paragrafo {
-  font-size: 20px;
-  font-family: Arial, Helvetica, sans-serif;
-  color: white;
-  font-weight: bold;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    font-weight: bold;
 }
 
 #bg-card-diabetes #titulo-back {
-  font-size: 20px;
-  font-family: Arial, Helvetica, sans-serif;
-  color: white;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
 }
 
 #imagem-principal {
-  border-radius: 10px;
-  box-shadow: 0px 6px 10px rgba(0, 0, 0, 0.396);
+    border-radius: 10px;
+    box-shadow: 0px 6px 10px rgba(0, 0, 0, 0.396);
 }
 
 /* Define a profundidade 3D e altura mínima para não achatar */
+
 .flip-card {
-  perspective: 1000px;
-  min-height: 360px;
+    perspective: 1000px;
+    min-height: 440px;
 }
 
 /* Container que realmente gira */
+
 .flip-card-inner {
-  position: relative;
-  width: 100%;
-  height: 100%;
-  transition: transform 0.7s cubic-bezier(0.4, 0.2, 0.2, 1);
-  transform-style: preserve-3d;
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.7s cubic-bezier(0.4, 0.2, 0.2, 1);
+    transform-style: preserve-3d;
 }
 
 /* Classe ativada via JS para girar 180 graus */
+
 .flip-card.virado .flip-card-inner {
-  transform: rotateY(180deg);
+    transform: rotateY(180deg);
 }
 
 /* Frente e Verso sobrepostos */
+
 .flip-card-front,
 .flip-card-back {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  -webkit-backface-visibility: hidden; /* Suporte Safari */
-  backface-visibility: hidden;
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    -webkit-backface-visibility: hidden; /* Suporte Safari */
+    backface-visibility: hidden;
 }
 
 /* O verso já começa rotacionado 180deg */
+
 .flip-card-back {
-  transform: rotateY(180deg);
+    transform: rotateY(180deg);
 }
 
-/* Opcional: controla a largura máxima total da seção */
-#tipos-diabetes.container-lg {
-  max-width: 960px;
+.type-row + .type-row {
+    margin-top: 16px;
 }
 
 .titulo-principal {
-  font-size: clamp(1.75rem, 3.2vw, 2.5rem);
-  font-family: Arial, Helvetica, sans-serif;
-  color: #0a5c3e;
-  font-weight: bold;
-  padding-top: 40px;
-  padding-bottom: 28px;
+    font-size: clamp(1.75rem, 3.2vw, 2.5rem);
+    font-family: Arial, Helvetica, sans-serif;
+    color: #0a5c3e;
+    font-weight: bold;
+    margin-bottom: 28px;
 }
 
 .imagem-diabetes {
-  width: 100%;
-  height: 100%;
-  min-height: 300px;
-  object-fit: cover;
-  border-radius: 10px;
-  box-shadow: 0px 6px 10px rgba(0, 0, 0, 0.396);
+    width: 100%;
+    height: 100%;
+    min-height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0px 6px 10px rgba(0, 0, 0, 0.396);
 }
 
 /* Container do efeito 3D Flip */
+
 .flip-tipo {
-  perspective: 1000px;
-  min-height: 300px;
+    perspective: 1000px;
+    min-height: 300px;
 }
 
 .flip-tipo-alto {
-  min-height: 440px;
+    min-height: 440px;
 }
 
 .flip-tipo-inner {
-  position: relative;
-  width: 100%;
-  height: 100%;
-  min-height: inherit;
-  transition: transform 0.7s cubic-bezier(0.4, 0.2, 0.2, 1);
-  transform-style: preserve-3d;
+    position: relative;
+    width: 100%;
+    height: 100%;
+    min-height: inherit;
+    transition: transform 0.7s cubic-bezier(0.4, 0.2, 0.2, 1);
+    transform-style: preserve-3d;
 }
 
 .flip-tipo.virado-tipo .flip-tipo-inner {
-  transform: rotateY(180deg);
+    transform: rotateY(180deg);
 }
 
 .flip-tipo-front,
 .flip-tipo-back {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  -webkit-backface-visibility: hidden;
-  backface-visibility: hidden;
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
 }
 
 .flip-tipo-back {
-  transform: rotateY(180deg);
-  padding: 24px;
+    transform: rotateY(180deg);
+    padding: 24px;
 }
 
 /* Estilo visual do card */
+
 .card-diabetes {
-  background-color: #16845b;
-  border-radius: 10px;
-  padding: 24px;
-  box-shadow: 0px 6px 10px rgba(0, 0, 0, 0.396);
+    background-color: #16845b;
+    border-radius: 10px;
+    padding: 24px;
+    box-shadow: 0px 6px 10px rgba(0, 0, 0, 0.396);
 }
 
 .titulo-tipos {
-  font-size: clamp(1.35rem, 2.2vw, 1.85rem);
-  font-family: Arial, Helvetica, sans-serif;
-  color: white;
-  font-weight: bold;
+    font-size: clamp(1.35rem, 2.2vw, 1.85rem);
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    font-weight: bold;
 }
 
 .paragrafo-tipos {
-  font-size: 16px;
-  line-height: 1.5;
-  font-family: Arial, Helvetica, sans-serif;
-  color: white;
-  text-align: left;
+    font-size: 16px;
+    line-height: 1.5;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    text-align: left;
 }
 
 .paragrafo-tipos-verso {
-  font-size: 15px;
-  line-height: 1.4;
-  font-family: Arial, Helvetica, sans-serif;
-  color: white;
-  text-align: left;
+    font-size: 15px;
+    line-height: 1.4;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    text-align: left;
 }
 
 #lista {
-  width: 100%;
-  max-width: fit-content; /* Mantém o bloco compacto, encostado à esquerda */
-  padding-left: 1.5rem;
-  margin-left: 0;
-  margin-right: auto;
+    width: 100%;
+    max-width: fit-content; /* Mantém o bloco compacto, encostado à esquerda */
+    padding-left: 1.5rem;
+    margin-left: 0;
+    margin-right: auto;
 }
 
-@media (max-width: 767.98px) {
-  .imagem-diabetes {
-    height: 220px;
-    min-height: 220px;
-  }
-
-  .flip-tipo,
-  .flip-tipo-alto,
-  .flip-tipo-inner {
-    min-height: 340px;
-  }
-
-  .flip-tipo-alto,
-  .flip-tipo-alto .flip-tipo-inner {
-    min-height: 470px;
-  }
-
-  .card-diabetes {
-    padding: 20px;
-  }
-}
 /* QUIZ */
+
 .quiz-section {
     background-color: #dbefe3;
     padding: 65px 0;
@@ -761,9 +779,307 @@ body {
     margin: 0;
 }
 
+/* CARROSSEL DE DICAS Jhonata */
+
+.container1 {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 50px 20px;
+}
+
+/* Cabeçalho do carrossel */
+
+.tips-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.tips-header h2 {
+    color: #0a5c3e;
+    font-size: 2.3rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.tips-header p {
+    color: #64746e;
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+/* CARROSSEL */
+
+.carousel-container {
+    position: relative;
+    width: 100%;
+    height: 430px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    perspective: 1200px;
+}
+
+.carousel {
+    position: relative;
+    width: 300px;
+    height: 380px;
+    transform-style: preserve-3d;
+}
+
+/* CARDS */
+
+.card {
+    position: absolute;
+    inset: 0;
+    width: 300px;
+    height: 380px;
+    padding: 0;
+    background: rgba(255, 255, 255, 0.722);
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+    user-select: none;
+    transition: transform 0.6s ease, opacity 0.6s ease, filter 0.6s ease;
+    backface-visibility: hidden;
+    justify-content: flex-end;
+}
+
+/* Imagens dos cards */
+
+/* Imagem ocupando 100% do card como background */
+
+.card img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: 0;
+    margin: 0;
+    z-index: 0;
+}
+
+/* Película para leitura dos textos sobre qualquer foto */
+
+.card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(10, 40, 25, 0.92) 25%,
+        rgba(10, 40, 25, 0.35) 70%,
+        rgba(10, 40, 25, 0.15) 100%
+    );
+    z-index: 1;
+}
+
+/* Textos posicionados acima da imagem e da película */
+
+.card span,
+.card h2,
+.card p,
+.card small {
+    position: relative;
+    z-index: 2;
+}
+
+.card span {
+    padding: 0 20px;
+    color: #86efac; /* Verde claro de destaque, igual ao banner */
+    font-size: 0.85rem;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.card h2 {
+    padding: 0 20px;
+    color: #ffffff;
+    font-size: 1.2rem;
+    margin: 0 0 8px;
+}
+
+.card p {
+    padding: 0 20px;
+    color: #e2e8f0;
+    line-height: 1.45;
+    font-size: 0.9rem;
+    margin: 0 0 12px;
+}
+
+.card small {
+    padding: 0 20px 18px;
+    color: #bbf7d0;
+    font-weight: bold;
+}
+
+/* Navegação do carrossel */
+
+.carousel-container .carousel-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+
+    width: 45px;
+    height: 45px;
+    padding: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+    border-radius: 50%;
+
+    background-color: #167a55;
+    color: white;
+
+    cursor: pointer;
+    z-index: 20;
+}
+
+.carousel-container .carousel-arrow:hover {
+    background-color: #105c40;
+}
+
+.carousel-container .prev {
+    left: 10px;
+}
+
+.carousel-container .next {
+    right: 10px;
+}
+
+/* MODAL */
+
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+
+    background: rgba(0, 0, 0, 0.6);
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+}
+
+.modal.active {
+    display: flex;
+}
+
+.modal-content {
+    position: relative;
+    background: white;
+
+    max-width: 650px;
+    width: 100%;
+
+    padding: 45px;
+    border-radius: 20px;
+
+    animation: aparecer 0.3s ease;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    overflow: hidden;
+}
+
+.modal-content span {
+    color: #159568;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.modal-content h2 {
+    color: #176b4e;
+    margin: 20px 0;
+}
+
+.modal-content p {
+    color: #66736e;
+    line-height: 1.8;
+}
+
+.modal-content img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    display: none;
+}
+
+.close {
+    position: absolute;
+    right: 20px;
+    top: 15px;
+
+    border: none;
+    background: none;
+
+    font-size: 30px;
+    cursor: pointer;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsividade e acessibilidade */
+
+@media (max-width: 767.98px) {
+    .imagem-diabetes {
+        height: 220px;
+        min-height: 220px;
+    }
+
+    .flip-tipo,
+    .flip-tipo-alto,
+    .flip-tipo-inner {
+        min-height: 340px;
+    }
+
+    .flip-tipo-alto,
+    .flip-tipo-alto .flip-tipo-inner {
+        min-height: 470px;
+    }
+
+    .card-diabetes {
+        padding: 20px;
+    }
+}
+
 /* RESPONSIVIDADE — TABLETS */
 
-@media (max-width: 991px) {
+@media (max-width: 991.98px) {
+
+    .navbar .navbar-nav {
+        align-items: flex-start;
+        gap: 8px;
+        padding-top: 16px;
+    }
+
+    .navbar .nav-link {
+        display: inline-block;
+        padding: 8px 0;
+    }
 
     .rodape-conteudo {
         grid-template-columns: repeat(2, 1fr);
@@ -791,6 +1107,31 @@ body {
 
     .banner p {
         font-size: 16px;
+    }
+
+    .section-content {
+        padding-top: 40px;
+        padding-bottom: 40px;
+    }
+
+    .titulo-principal {
+        margin-bottom: 20px;
+    }
+
+    #bg-card-diabetes #titulo {
+        font-size: 32px;
+    }
+
+    #bg-card-diabetes #paragrafo {
+        font-size: 17px;
+    }
+
+    .flip-card {
+        min-height: 480px;
+    }
+
+    #imagem-principal img {
+        max-height: 300px;
     }
 
     .quiz-section {
@@ -854,304 +1195,11 @@ body {
 
 }
 
-
-/* CARROSSEL DE DICAS Jhonata */
-
-
-.container1 {
-    width: 100%;
-    max-width: 1200px;
-    margin: auto;
-    padding: 50px 20px;
-}
-
-header {
-    text-align: center;
-    margin-bottom: 40px;
-}
-
-header h1 {
-    color: #167a55;
-    font-size: 2.3rem;
-    margin-bottom: 15px;
-}
-
-header p {
-    color: #64746e;
-    line-height: 1.6;
-}
-
-/* CARROSSEL */
-
-.carousel-container {
-    position: relative;
-    width: 100%;
-    height: 430px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    perspective: 1200px;
-}
-
-.carousel {
-    position: relative;
-    width: 300px;
-    height: 310px;
-    transform-style: preserve-3d;
-}
-
-/* CARDS */
-
-
-.card {
-    position: absolute;
-    inset: 0;
-    width: 300px;
-    height: 380px;
-    padding: 0;
-
-    background: rgba(255, 255, 255, 0.722); /* parte de baixo do card */
-    border-radius: 18px;
-    overflow: hidden;
-
-    box-shadow: 0 5px 20px rgba(0,0,0,0.12);
-
-    display: flex;
-    flex-direction: column;
-
-    cursor: pointer;
-    user-select: none;
-
-    transition:
-        transform 0.6s ease,
-        opacity 0.6s ease,
-        filter 0.6s ease;
-
-    backface-visibility: hidden;
-}
-
-
-
-
-/* IMAGENS DOS CARDS */
-
-
-.card {
-    position: absolute;
-    inset: 0;
-    width: 300px;
-    height: 380px;
-    padding: 0;
-
-    border-radius: 18px;
-    overflow: hidden;
-    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
-
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-end; /* Alinha o texto na parte inferior */
-
-    cursor: pointer;
-    user-select: none;
-    transition: transform 0.6s ease, opacity 0.6s ease, filter 0.6s ease;
-    backface-visibility: hidden;
-}
-
-/* Imagem ocupando 100% do card como background */
-.card img {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-    border-radius: 0;
-    margin: 0;
-    z-index: 0;
-}
-
-/* Película para leitura dos textos sobre qualquer foto */
-.card::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(
-        to top,
-        rgba(10, 40, 25, 0.92) 25%,
-        rgba(10, 40, 25, 0.35) 70%,
-        rgba(10, 40, 25, 0.15) 100%
-    );
-    z-index: 1;
-}
-
-/* Textos posicionados acima da imagem e da película */
-.card span,
-.card h2,
-.card p,
-.card small {
-    position: relative;
-    z-index: 2;
-}
-
-.card span {
-    padding: 0 20px;
-    color: #86efac; /* Verde claro de destaque, igual ao banner */
-    font-size: 0.85rem;
-    font-weight: bold;
-    margin-bottom: 6px;
-}
-
-.card h2 {
-    padding: 0 20px;
-    color: #ffffff;
-    font-size: 1.2rem;
-    margin: 0 0 8px;
-}
-
-.card p {
-    padding: 0 20px;
-    color: #e2e8f0;
-    line-height: 1.45;
-    font-size: 0.9rem;
-    margin: 0 0 12px;
-}
-
-.card small {
-    padding: 0 20px 18px;
-    color: #bbf7d0;
-    font-weight: bold;
-}
-
-
-
-
-/* NAVEGAÇÃO */
-
-.nav {
-    position: absolute;
-    top: 50%;
-    transform: translateY(-50%);
-
-    width: 45px;
-    height: 45px;
-
-    border: none;
-    border-radius: 50%;
-
-    background: #167a55;
-    color: white;
-
-    font-size: 20px;
-    cursor: pointer;
-
-    z-index: 20;
-}
-
-.nav:hover {
-    background: #105c40;
-}
-
-.prev {
-    left: 0;
-}
-
-.next {
-    right: 0;
-}
-
-/* MODAL */
-
-.modal {
-    display: none;
-    position: fixed;
-    inset: 0;
-    z-index: 1000;
-
-    background: rgba(0,0,0,0.6);
-
-    justify-content: center;
-    align-items: center;
-
-    padding: 20px;
-}
-
-.modal.active {
-    display: flex;
-}
-
-.modal-content {
-    position: relative;
-    background: white;
-
-    max-width: 650px;
-    width: 100%;
-
-    padding: 45px;
-    border-radius: 20px;
-
-    animation: aparecer 0.3s ease;
-
-    background-size: cover;
-background-position: center;
-background-repeat: no-repeat;
-position: relative;
-overflow: hidden;
-}
-
-.modal-content span {
-    color: #159568;
-    font-size: 0.8rem;
-    font-weight: bold;
-}
-
-.modal-content h2 {
-    color: #176b4e;
-    margin: 20px 0;
-}
-
-.modal-content p {
-    color: #66736e;
-    line-height: 1.8;
-}
-
-.modal-content img {
-    width: 100%;
-    height: 220px;
-    object-fit: cover;
-    border-radius: 12px;
-    margin-bottom: 20px;
-    display: none;
-}
-
-.close {
-    position: absolute;
-    right: 20px;
-    top: 15px;
-
-    border: none;
-    background: none;
-
-    font-size: 30px;
-    cursor: pointer;
-}
-
-@keyframes aparecer {
-    from {
-        opacity: 0;
-        transform: translateY(20px);
-    }
-
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-/* RESPONSIVIDADE */
+/* Responsividade do carrossel */
 
 @media (max-width: 600px) {
 
-    header h1 {
+    .tips-header h2 {
         font-size: 1.7rem;
     }
 
@@ -1160,6 +1208,8 @@ overflow: hidden;
     }
 
     .carousel {
+        width: 260px;
+        height: 380px;
         transform: scale(0.85);
     }
 
@@ -1167,57 +1217,20 @@ overflow: hidden;
         width: 260px;
     }
 
- .nav {
-    position: absolute;
-    top: 50%;
-    transform: translateY(-50%);
-
-    width: 45px;
-    height: 45px;
-    padding: 0;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    border: none;
-    border-radius: 50%;
-
-    background: #167a55;
-    color: white;
-
-    font-size: 20px;
-    font-weight: bold;
-    line-height: 0; /* Zera a altura da linha da fonte Arial */
-    cursor: pointer;
-    z-index: 20;
-}
-
-/* Ajuste fino horizontal para compensar o desenho do < e > */
-.prev {
-    left: 0;
-    padding-right: 2px; 
-}
-
-.next {
-    right: 0;
-    padding-left: 2px;
-}
-
-
-
-    
-
-    .prev {
-        left: -5px;
+    .carousel-container .carousel-arrow {
+        width: 36px;
+        height: 36px;
     }
 
-    .next {
-        right: -5px;
+    .carousel-container .prev {
+        left: 0;
+    }
+
+    .carousel-container .next {
+        right: 0;
     }
 
     .modal-content {
         padding: 35px 25px;
     }
 }
-
