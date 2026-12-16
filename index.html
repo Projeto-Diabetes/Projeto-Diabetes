@@ -422,117 +422,17 @@
         </div>
       </div>
     </section>
-    <!-- SEÇÃO QUIZ -->
-    <section class="quiz-section" id="quiz">
-      <div class="container">
-        <!-- Cabeçalho da seção -->
-        <div class="quiz-cabecalho">
-          <span class="quiz-letreiro">
-            <i class="fa-solid fa-brain"></i>
-            APRENDA DE FORMA INTERATIVA
-          </span>
-
-          <h2>O quanto você sabe sobre diabetes?</h2>
-
-          <p>
-            Teste seus conhecimentos, descubra novos fatos e aprenda a cuidar
-            melhor da sua saúde.
-          </p>
-        </div>
-
-        <!-- Cartão principal -->
-        <div class="quiz-card">
-          <!-- Área das perguntas -->
-          <div id="quiz-conteudo">
-            <!-- Informações superiores -->
-            <div class="quiz-informacoes">
-              <span id="quiz-contador"> Pergunta 1 de 6 </span>
-
-              <span class="quiz-pontuacao">
-                <i class="fa-solid fa-circle-check"></i>
-                <span id="quiz-acertos">0 acertos</span>
-              </span>
-            </div>
-
-            <!-- Barra de progresso -->
-            <div
-              class="quiz-progresso"
-              role="progressbar"
-              aria-label="Progresso do quiz"
-              aria-valuemin="0"
-              aria-valuemax="100"
-              aria-valuenow="0"
-            >
-              <div id="quiz-barra"></div>
-            </div>
-
-            <!-- Pergunta -->
-            <h3 id="quiz-pergunta" tabindex="-1"></h3>
-
-            <!-- Alternativas -->
-            <div id="quiz-alternativas"></div>
-
-            <!-- Explicação da resposta -->
-            <div id="quiz-feedback" class="quiz-feedback" role="status" hidden>
-              <h4 id="quiz-feedback-titulo"></h4>
-
-              <p id="quiz-explicacao"></p>
-            </div>
-
-            <!-- Botão para avançar -->
-            <div class="quiz-acoes">
-              <button
-                type="button"
-                id="quiz-proximo"
-                class="quiz-botao"
-                disabled
-              >
-                Próxima pergunta
-                <i class="fa-solid fa-arrow-right"></i>
-              </button>
-            </div>
-          </div>
-
-          <!-- Resultado final -->
-          <div id="quiz-resultado" class="quiz-resultado" hidden>
-            <div class="quiz-trofeu">
-              <i class="fa-solid fa-trophy"></i>
-            </div>
-
-            <h3 tabindex="-1">Quiz concluído!</h3>
-
-            <p>Confira o seu desempenho:</p>
-
-            <div id="quiz-nota" class="quiz-nota"></div>
-
-            <p id="quiz-mensagem"></p>
-
-            <button type="button" id="quiz-reiniciar" class="quiz-botao">
-              <i class="fa-solid fa-rotate-right"></i>
-              Refazer quiz
-            </button>
-          </div>
-        </div>
-
-        <!-- Aviso educativo -->
-        <p class="quiz-aviso">
-          <i class="fa-solid fa-circle-info"></i>
-          Este quiz possui finalidade educativa e não substitui uma avaliação
-          médica.
-        </p>
-      </div>
-    </section>
-
+    
 
     <!-- SEÇÃO CARROSSEL DE DICAS Jhonata -->
 
 <div class="container">
 
   <header>
-    <h1>Dicas e Cuidados para Prevenção do Diabetes</h1>
+    <h1>Dicas e Cuidados para Prevenção e Controle do Diabetes</h1>
     <p>
       Informações essenciais e hábitos diários
-      para prevenir o diabetes.
+      para prevenir e controlar o diabetes.
     </p>
   </header>
 
@@ -543,7 +443,7 @@
     <div class="carousel" id="carousel">
 
       <article class="card" data-title="Alimentação Equilibrada"
-        data-description="Priorize alimentos naturais como legumes, verduras, frutas e grãos integrais. Evite o consumo excessivo de açúcar e alimentos ultraprocessados.">
+        data-description="Manter uma alimentação equilibrada é uma das formas mais eficazes de prevenir o diabetes tipo 2. Ao priorizar alimentos ricos em fibras — como verduras, legumes, frutas inteiras, feijão e grãos integrais —, o organismo absorve os carboidratos mais lentamente, evitando picos de glicose no sangue e reduzindo a sobrecarga do pâncreas. Além disso, substituir refrigerantes, doces e ultraprocessados por comida de verdade ajuda a controlar o peso corporal e melhora a ação da insulina, protegendo sua saúde no dia a dia.">
 
         <img src="imagens/alimentos.jpg" alt="Alimentação equilibrada">
 
@@ -554,7 +454,7 @@
       </article>
 
       <article class="card" data-title="Atividade Física"
-        data-description="A prática regular de exercícios ajuda o organismo a utilizar melhor a glicose. Procure realizar pelo menos 150 minutos de atividade moderada por semana, respeitando suas condições físicas.">
+        data-description="Praticar atividades físicas regularmente é fundamental para prevenir o diabetes tipo 2, pois os músculos utilizam a glicose do sangue como fonte de energia durante e após o movimento. Esse processo aumenta a sensibilidade à insulina, fazendo com que o hormônio trabalhe de forma muito mais eficiente e reduza os níveis de açúcar circulantes. Caminhadas, ciclismo, dança ou musculação por pelo menos 150 minutos na semana também ajudam a controlar o peso e fortalecem o sistema cardiovascular.">
 
         <img src="imagens/atividade fisica.jpg" alt="Atividade física">
 
@@ -565,7 +465,7 @@
       </article>
 
       <article class="card" data-title="Controle do Peso"
-        data-description="Manter um peso corporal saudável pode reduzir o risco de desenvolver diabetes tipo 2. Alimentação equilibrada e exercícios são importantes aliados.">
+        data-description="Manter um peso corporal saudável é um dos pilares mais importantes na prevenção do diabetes tipo 2. O acúmulo de gordura, especialmente na região abdominal, libera substâncias inflamatórias que dificultam a ação da insulina, fazendo com que o pâncreas precise trabalhar em dobro para equilibrar o açúcar no sangue. Estudos mostram que perder apenas 5% a 7% do peso corporal, combinando alimentação equilibrada e exercícios, já reduz drasticamente o risco de desenvolver a doença.">
 
         <img src="imagens/peso.jpg" alt="Controle do peso">
 
@@ -576,7 +476,7 @@
       </article>
 
       <article class="card" data-title="Hidratação"
-        data-description="Beba água regularmente durante o dia. Prefira água em vez de refrigerantes e bebidas açucaradas.">
+        data-description="Manter o corpo bem hidratado é um hábito simples que ajuda diretamente no controle do açúcar no sangue e na prevenção do diabetes tipo 2. A água auxilia os rins a filtrarem e eliminarem o excesso de glicose pela urina, além de contribuir para o equilíbrio metabólico e a circulação sanguínea. Substituir refrigerantes, sucos de caixinha e bebidas adoçadas por água pura ao longo do dia também evita picos de glicemia e reduz o consumo de calorias desnecessárias.">
 
         <img src="imagens/beba agua.jpg" alt="Hidratação">
 
@@ -587,9 +487,9 @@
       </article>
 
       <article class="card" data-title="Sono e Estresse"
-        data-description="Dormir bem e controlar o estresse são hábitos importantes para a saúde. Mantenha horários regulares para dormir e procure atividades relaxantes.">
+        data-description="Dormir bem e gerenciar o estresse diário são essenciais para manter o equilíbrio hormonal e prevenir o diabetes tipo 2. Noites mal dormidas e a tensão constante aumentam a liberação de cortisol e adrenalina, hormônios que elevam a glicose no sangue e reduzem a sensibilidade do corpo à insulina. Dormir de 7 a 8 horas por noite e reservar momentos para descanso, lazer ou atividades relaxantes ajuda a regular o apetite, protege o metabolismo e diminui o risco da doença.">
 
-        <img src="imagens/familia.jpg" alt="Sono e bem-estar">
+        <img src="imagens/sono.png" alt="Sono e bem-estar">
 
 
         <h2>Sono e Estresse</h2>
@@ -598,7 +498,7 @@
       </article>
 
       <article class="card" data-title="Exames de Rotina"
-        data-description="Os exames periódicos ajudam a identificar alterações na glicose. Converse com um profissional de saúde sobre a necessidade de realizar exames de glicemia e hemoglobina glicada.">
+        data-description="Realizar exames de rotina é uma das formas mais seguras de prevenir o diabetes tipo 2, pois a doença costuma evoluir de maneira silenciosa e sem sintomas nas fases iniciais. Testes simples de sangue, como a glicemia de jejum e a hemoglobina glicada, permitem identificar alterações precoces, como o pré-diabetes. Com o diagnóstico antecipado e o acompanhamento médico, é possível ajustar a alimentação e a rotina de exercícios a tempo de evitar que o quadro avance.">
 
         <img src="imagens/medica.jpg" alt="Exames de rotina">
 
@@ -609,13 +509,38 @@
       </article>
 
       <article class="card" data-title="Acompanhamento Médico"
-        data-description="Consultas regulares permitem avaliar fatores de risco, orientar hábitos saudáveis e identificar precocemente alterações na saúde.">
+        data-description="Manter consultas médicas regulares é fundamental para prevenir o diabetes tipo 2, especialmente para quem possui histórico familiar, sobrepeso ou pressão alta. O profissional de saúde avalia seus fatores de risco individuais, interpreta exames preventivos e orienta metas seguras de alimentação, peso e exercícios. Com esse suporte contínuo, é possível corrigir pequenas alterações metabólicas antes que elas evoluam para a doença.">
 
         <img src="imagens/gota de sangue.jpg" alt="Acompanhamento médico">
 
 
         <h2>Acompanhamento Médico</h2>
         <p>Faça acompanhamento com profissionais de saúde.</p>
+        <small>Clique para saber mais →</small>
+      </article>
+
+
+      <article class="card" data-title="Gestação Saudável"
+        data-description="Cuidar da saúde desde o início da gravidez é essencial para prevenir o diabetes gestacional e proteger tanto a mãe quanto o bebê. Fazer o pré-natal regularmente garante o acompanhamento do ganho de peso e a realização de exames de glicemia nos períodos recomendados. Além disso, fracionar as refeições ao longo do dia priorizando fibras, proteínas magras e alimentos integrais, evitar o excesso de doces e praticar atividades físicas leves liberadas pelo obstetra ajudam a equilibrar os hormônios da gestação e o açúcar no sangue.">
+      
+        <img src="imagens/medica-com-mulher-gravida.jpg" alt="Acompanhamento médico">
+      
+      
+        <h2>Gestação Saudável</h2>
+        <p>Cuide da saúde durante a gravidez.</p>
+        <small>Clique para saber mais →</small>
+      </article>
+
+
+
+      <article class="card" data-title="Diabetes Melitus Tipo 1"
+        data-description="O diabetes tipo 1 é uma doença autoimune em que o sistema imunológico destrói as células do pâncreas produtoras de insulina. Ele não é adquirido por maus hábitos ao longo do tempo e não é puramente hereditário: surge da combinação entre predisposição genética e gatilhos ambientais, como infecções virais, manifestando-se geralmente na infância ou adolescência. Como o corpo deixa de produzir insulina, o controle exige aplicação diária do hormônio, monitoramento da glicemia, alimentação planejada, exercícios e acompanhamento médico.">
+      
+        <img src="imagens/familia.jpg" alt="Acompanhamento médico">
+      
+      
+        <h2>Diabetes Melitus Tipo 1</h2>
+        <p>Entenda o diabetes tipo 1 e como gerenciá-lo.</p>
         <small>Clique para saber mais →</small>
       </article>
 
@@ -659,6 +584,95 @@
 
 </div>
 
+<!-- SEÇÃO QUIZ -->
+<section class="quiz-section" id="quiz">
+  <div class="container">
+    <!-- Cabeçalho da seção -->
+    <div class="quiz-cabecalho">
+      <span class="quiz-letreiro">
+        <i class="fa-solid fa-brain"></i>
+        APRENDA DE FORMA INTERATIVA
+      </span>
+
+      <h2>O quanto você sabe sobre diabetes?</h2>
+
+      <p>
+        Teste seus conhecimentos, descubra novos fatos e aprenda a cuidar
+        melhor da sua saúde.
+      </p>
+    </div>
+
+    <!-- Cartão principal -->
+    <div class="quiz-card">
+      <!-- Área das perguntas -->
+      <div id="quiz-conteudo">
+        <!-- Informações superiores -->
+        <div class="quiz-informacoes">
+          <span id="quiz-contador"> Pergunta 1 de 6 </span>
+
+          <span class="quiz-pontuacao">
+            <i class="fa-solid fa-circle-check"></i>
+            <span id="quiz-acertos">0 acertos</span>
+          </span>
+        </div>
+
+        <!-- Barra de progresso -->
+        <div class="quiz-progresso" role="progressbar" aria-label="Progresso do quiz" aria-valuemin="0"
+          aria-valuemax="100" aria-valuenow="0">
+          <div id="quiz-barra"></div>
+        </div>
+
+        <!-- Pergunta -->
+        <h3 id="quiz-pergunta" tabindex="-1"></h3>
+
+        <!-- Alternativas -->
+        <div id="quiz-alternativas"></div>
+
+        <!-- Explicação da resposta -->
+        <div id="quiz-feedback" class="quiz-feedback" role="status" hidden>
+          <h4 id="quiz-feedback-titulo"></h4>
+
+          <p id="quiz-explicacao"></p>
+        </div>
+
+        <!-- Botão para avançar -->
+        <div class="quiz-acoes">
+          <button type="button" id="quiz-proximo" class="quiz-botao" disabled>
+            Próxima pergunta
+            <i class="fa-solid fa-arrow-right"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Resultado final -->
+      <div id="quiz-resultado" class="quiz-resultado" hidden>
+        <div class="quiz-trofeu">
+          <i class="fa-solid fa-trophy"></i>
+        </div>
+
+        <h3 tabindex="-1">Quiz concluído!</h3>
+
+        <p>Confira o seu desempenho:</p>
+
+        <div id="quiz-nota" class="quiz-nota"></div>
+
+        <p id="quiz-mensagem"></p>
+
+        <button type="button" id="quiz-reiniciar" class="quiz-botao">
+          <i class="fa-solid fa-rotate-right"></i>
+          Refazer quiz
+        </button>
+      </div>
+    </div>
+
+    <!-- Aviso educativo -->
+    <p class="quiz-aviso">
+      <i class="fa-solid fa-circle-info"></i>
+      Este quiz possui finalidade educativa e não substitui uma avaliação
+      médica.
+    </p>
+  </div>
+</section>
 
 
 

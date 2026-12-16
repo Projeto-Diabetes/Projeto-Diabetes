@@ -935,46 +935,92 @@ header p {
 
 /* IMAGENS DOS CARDS */
 
-.card img {
-    width: 100%;
-    height: 150px;
-    object-fit: cover;
-    display: block;
-    border-radius: 12px;
-    margin-bottom: 15px;
+
+.card {
+    position: absolute;
+    inset: 0;
+    width: 300px;
+    height: 380px;
+    padding: 0;
+
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end; /* Alinha o texto na parte inferior */
+
+    cursor: pointer;
+    user-select: none;
+    transition: transform 0.6s ease, opacity 0.6s ease, filter 0.6s ease;
+    backface-visibility: hidden;
 }
 
+/* Imagem ocupando 100% do card como background */
+.card img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: 0;
+    margin: 0;
+    z-index: 0;
+}
 
+/* Película para leitura dos textos sobre qualquer foto */
+.card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(10, 40, 25, 0.92) 25%,
+        rgba(10, 40, 25, 0.35) 70%,
+        rgba(10, 40, 25, 0.15) 100%
+    );
+    z-index: 1;
+}
+
+/* Textos posicionados acima da imagem e da película */
+.card span,
+.card h2,
+.card p,
+.card small {
+    position: relative;
+    z-index: 2;
+}
 
 .card span {
-    padding: 12px 20px 0;
-    color: #159568;
+    padding: 0 20px;
+    color: #86efac; /* Verde claro de destaque, igual ao banner */
     font-size: 0.85rem;
     font-weight: bold;
-    margin-bottom: 8px;
+    margin-bottom: 6px;
 }
 
 .card h2 {
     padding: 0 20px;
-    color: #176b4e;
+    color: #ffffff;
     font-size: 1.2rem;
-    margin: 0 0 10px;
+    margin: 0 0 8px;
 }
 
 .card p {
     padding: 0 20px;
-    color: #66736e;
-    line-height: 1.5;
-    margin: 0;
+    color: #e2e8f0;
+    line-height: 1.45;
+    font-size: 0.9rem;
+    margin: 0 0 12px;
 }
 
 .card small {
-    margin-top: auto;
-    padding: 12px 20px;
-    color: #159568;
+    padding: 0 20px 18px;
+    color: #bbf7d0;
     font-weight: bold;
 }
-
 
 
 
@@ -1121,10 +1167,46 @@ overflow: hidden;
         width: 260px;
     }
 
-    .nav {
-        width: 35px;
-        height: 35px;
-    }
+ .nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+
+    width: 45px;
+    height: 45px;
+    padding: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+    border-radius: 50%;
+
+    background: #167a55;
+    color: white;
+
+    font-size: 20px;
+    font-weight: bold;
+    line-height: 0; /* Zera a altura da linha da fonte Arial */
+    cursor: pointer;
+    z-index: 20;
+}
+
+/* Ajuste fino horizontal para compensar o desenho do < e > */
+.prev {
+    left: 0;
+    padding-right: 2px; 
+}
+
+.next {
+    right: 0;
+    padding-left: 2px;
+}
+
+
+
+    
 
     .prev {
         left: -5px;
