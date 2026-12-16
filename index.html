@@ -523,6 +523,146 @@
       </div>
     </section>
 
+
+    <!-- SEÇÃO CARROSSEL DE DICAS Jhonata -->
+
+<div class="container">
+
+  <header>
+    <h1>Dicas e Cuidados para Prevenção do Diabetes</h1>
+    <p>
+      Informações essenciais e hábitos diários
+      para prevenir o diabetes.
+    </p>
+  </header>
+
+  <main class="carousel-container">
+
+    <button class="nav prev" id="prevBtn">&#10094;</button>
+
+    <div class="carousel" id="carousel">
+
+      <article class="card" data-title="Alimentação Equilibrada"
+        data-description="Priorize alimentos naturais como legumes, verduras, frutas e grãos integrais. Evite o consumo excessivo de açúcar e alimentos ultraprocessados.">
+
+        <img src="imagens/alimentos.jpg" alt="Alimentação equilibrada">
+
+
+        <h2>Alimentação Equilibrada</h2>
+        <p>Priorize alimentos naturais e refeições equilibradas.</p>
+        <small>Clique para saber mais →</small>
+      </article>
+
+      <article class="card" data-title="Atividade Física"
+        data-description="A prática regular de exercícios ajuda o organismo a utilizar melhor a glicose. Procure realizar pelo menos 150 minutos de atividade moderada por semana, respeitando suas condições físicas.">
+
+        <img src="imagens/atividade fisica.jpg" alt="Atividade física">
+
+
+        <h2>Atividade Física</h2>
+        <p>Pratique exercícios físicos regularmente.</p>
+        <small>Clique para saber mais →</small>
+      </article>
+
+      <article class="card" data-title="Controle do Peso"
+        data-description="Manter um peso corporal saudável pode reduzir o risco de desenvolver diabetes tipo 2. Alimentação equilibrada e exercícios são importantes aliados.">
+
+        <img src="imagens/peso.jpg" alt="Controle do peso">
+
+
+        <h2>Controle do Peso</h2>
+        <p>Mantenha hábitos saudáveis diariamente.</p>
+        <small>Clique para saber mais →</small>
+      </article>
+
+      <article class="card" data-title="Hidratação"
+        data-description="Beba água regularmente durante o dia. Prefira água em vez de refrigerantes e bebidas açucaradas.">
+
+        <img src="imagens/beba agua.jpg" alt="Hidratação">
+
+
+        <h2>Hidratação</h2>
+        <p>Beba água e evite bebidas açucaradas.</p>
+        <small>Clique para saber mais →</small>
+      </article>
+
+      <article class="card" data-title="Sono e Estresse"
+        data-description="Dormir bem e controlar o estresse são hábitos importantes para a saúde. Mantenha horários regulares para dormir e procure atividades relaxantes.">
+
+        <img src="imagens/familia.jpg" alt="Sono e bem-estar">
+
+
+        <h2>Sono e Estresse</h2>
+        <p>Cuide da qualidade do sono e do bem-estar.</p>
+        <small>Clique para saber mais →</small>
+      </article>
+
+      <article class="card" data-title="Exames de Rotina"
+        data-description="Os exames periódicos ajudam a identificar alterações na glicose. Converse com um profissional de saúde sobre a necessidade de realizar exames de glicemia e hemoglobina glicada.">
+
+        <img src="imagens/medica.jpg" alt="Exames de rotina">
+
+
+        <h2>Exames de Rotina</h2>
+        <p>Acompanhe seus níveis de glicemia.</p>
+        <small>Clique para saber mais →</small>
+      </article>
+
+      <article class="card" data-title="Acompanhamento Médico"
+        data-description="Consultas regulares permitem avaliar fatores de risco, orientar hábitos saudáveis e identificar precocemente alterações na saúde.">
+
+        <img src="imagens/gota de sangue.jpg" alt="Acompanhamento médico">
+
+
+        <h2>Acompanhamento Médico</h2>
+        <p>Faça acompanhamento com profissionais de saúde.</p>
+        <small>Clique para saber mais →</small>
+      </article>
+
+    </div>
+
+    <button class="nav next" id="nextBtn">&#10095;</button>
+
+  </main>
+
+  <footer>
+    <p class="quiz-aviso">
+          <i class="fa-solid fa-circle-info"></i>
+      Este conteúdo é informativo e não substitui
+      orientação médica profissional.
+    </p>
+  </footer>
+
+</div>
+
+<!-- Modal -->
+
+<div class="modal" id="modal">
+
+  <div class="modal-content">
+
+    <button class="close" id="closeModal">&times;</button>
+
+    <img id="modalImage" src="" alt="Imagem da dica">
+
+    <span>PREVENÇÃO AO DIABETES</span>
+
+    <h2 id="modalTitle"></h2>
+
+    <p id="modalDescription"></p>
+
+  </div>
+
+</div>
+
+<! -- Carrocel termina aqui -->
+
+</div>
+
+
+
+
+
     <footer class="rodape" id="contato">
       <div class="container">
         <div class="rodape-conteudo">
@@ -709,5 +849,9 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script src="quiz.js"></script>
     <script src="cards.js"></script>
+    <script src="script.js"></script>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+
   </body>
+
 </html>
