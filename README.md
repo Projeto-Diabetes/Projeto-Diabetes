@@ -125,7 +125,7 @@ O desenvolvimento foi dividido entre os quatro integrantes da equipe, de acordo 
 | Integrante | Responsabilidades |
 | --- | --- |
 | Gabriel Henrique Vieira Miranda | Seção inicial, banner e menu de navegação. |
-| Matheus | Seções sobre diabetes e tipos de diabetes, incluindo os cards informativos e suas interações. |
+| Mateus Guimarães Souza | Seções sobre diabetes e tipos de diabetes, incluindo os cards informativos e suas interações. |
 | Jhonata Gabriel Rodrigues de Souza Dias | Seção de prevenção e cuidados, incluindo o carrossel de conteúdos e suas interações. |
 | Yago Teixeira Almeida Nascimento | Quiz educativo, lógica de perguntas e respostas, feedback e pontuação, além do rodapé com contatos, links úteis e instituições de referência. |
 
